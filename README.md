@@ -2,11 +2,12 @@
 
 **GitHub repository:** <https://github.com/MakaiDB/F1_seasonal_drivers_stats.git>
 
-**Demo video (Canvas):** <PASTE YOUR CANVAS VIDEO LINK HERE>
+**Demo video (Canvas):** <<video controls src="Screen Recording 2026-11-29 at 7.13.26 AM.mov" title="Title"></video>>
 
 A web app that shows the current Formula 1 season's driver standings, lets you click a driver to see their race-by-race results, and lets you save favorite drivers with personal notes.
 
-*Author: <YOUR NAME> | Course: <COURSE NAME / NUMBER>*
+*Author: <Makai DeBerry>
+*Email: <makai.deberry@gmail.com>
 
 ---
 
