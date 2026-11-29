@@ -1,0 +1,8 @@
+body { font-family: system-ui, sans-serif; background: #15151e; color: #eee; margin: 0; }
+main { max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
+h1 span { color: #e10600; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: .5rem .75rem; text-align: left; border-bottom: 1px solid #333; }
+th { color: #aaa; font-weight: 600; }
+.warn { color: #f5b942; }
+.error { color: #ff6b6b; }
