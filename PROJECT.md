@@ -21,11 +21,11 @@ CURRENT STATE
 - /api/drivers fetches standings from Jolpica, caches them in Mongo
   (collections: drivers, meta) for 6 hours, and falls back to cached data if the API fails.
 - Frontend renders a standings table with a loading message and error handling.
+- Favorites and notes: full CRUD REST endpoints (POST/GET/PUT/DELETE /api/favorites),
+   stored in Mongo, with UI buttons. DONE
+- Driver detail view with race results. DONE
 
 NEXT FEATURES
-1. Favorites and notes: full CRUD REST endpoints (POST/GET/PUT/DELETE /api/favorites),
-   stored in Mongo, with UI buttons.
-2. Driver detail view with race results.
 3. Input validation, loading/error states, tests, README.
 
 CONVENTIONS
