@@ -6,3 +6,9 @@ th, td { padding: .5rem .75rem; text-align: left; border-bottom: 1px solid #333;
 th { color: #aaa; font-weight: 600; }
 .warn { color: #f5b942; }
 .error { color: #ff6b6b; }
+button { cursor: pointer; }
+.star { background: none; border: none; color: #e10600; font-size: 1.2rem; }
+.link { background: none; border: none; color: #eee; padding: 0; font: inherit;
+  text-decoration: underline; cursor: pointer; }
+td input[type="text"] { width: 60%; padding: .25rem; margin-right: .4rem;
+  background: #222; color: #eee; border: 1px solid #444; border-radius: 4px; }

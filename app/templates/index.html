@@ -12,10 +12,11 @@
     <p id="status" role="status">Loading standings…</p>
     <table id="standings" hidden>
       <thead>
-        <tr><th>Pos</th><th>Driver</th><th>Team</th><th>Pts</th><th>Wins</th></tr>
+        <tr><th>Pos</th><th>Driver</th><th>Team</th><th>Pts</th><th>Wins</th><th>Fav</th><th>Note</th></tr>
       </thead>
       <tbody></tbody>
     </table>
+    <section id="results" hidden></section>
   </main>
   <script src="{{ url_for('static', filename='app.js') }}"></script>
 </body>
